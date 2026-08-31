@@ -176,6 +176,7 @@
 		els.summaryTotal = root.querySelector( '#epa-be-summary-total' );
 		els.addDateBtn = root.querySelector( '#epa-be-add-date' );
 		els.dateHint = root.querySelector( '#epa-be-date-hint' );
+		els.branchNote = root.querySelector( '#epa-be-branch-note' );
 		els.summaryMedia = root.querySelector( '#epa-be-summary-media' );
 		els.confirmation = root.querySelector( '#epa-be-confirmation' );
 		els.prevBtn = root.querySelector( '.epa-be-btn-prev' );
@@ -549,6 +550,12 @@
 			card.appendChild( label );
 
 			card.addEventListener( 'click', function () {
+				// Already booked under another date: refusing the click is
+				// kinder than accepting it and rejecting it on Continue.
+				if ( card.classList.contains( 'is-taken' ) ) {
+					return;
+				}
+
 				state.shabbat = option.isoDate;
 				state.shabbatLabel = option.label;
 				state.isHoliday = option.isHoliday;
@@ -577,7 +584,23 @@
 		var cards = els.shabbatOptions.querySelectorAll( '.epa-be-shabbat-card' );
 
 		Array.prototype.forEach.call( cards, function ( card ) {
-			card.classList.toggle( 'active', card.dataset.date === state.shabbat );
+			var iso   = card.dataset.date;
+			var taken = dateTakenElsewhere( iso );
+
+			card.classList.toggle( 'active', iso === state.shabbat );
+			card.classList.toggle( 'is-taken', taken );
+			card.setAttribute( 'aria-disabled', taken ? 'true' : 'false' );
+
+			var note = card.querySelector( '.epa-be-shabbat-card-taken' );
+
+			if ( taken && ! note ) {
+				note = document.createElement( 'span' );
+				note.className = 'epa-be-shabbat-card-taken';
+				note.textContent = config.i18n.dateAlreadyChosen;
+				card.appendChild( note );
+			} else if ( ! taken && note ) {
+				note.remove();
+			}
 		} );
 	}
 
@@ -922,6 +945,26 @@
 		updateStepUI();
 	}
 
+	/**
+	 * The branch belongs to the whole booking, not to one date.
+	 *
+	 * The step that chooses it looks identical whichever date is being
+	 * edited, so changing it there reads like it applies to that date -
+	 * and it silently applied to all of them. Saying so is enough; the
+	 * choice stays open, because a guest who realises they want the
+	 * other branch wants it for the whole trip anyway.
+	 */
+	function updateBranchNote() {
+		if ( ! els.branchNote ) {
+			return;
+		}
+
+		var shared = state.dates.length > 1;
+
+		els.branchNote.textContent = shared ? config.i18n.branchShared : '';
+		els.branchNote.hidden = ! shared;
+	}
+
 	function removeDate( index ) {
 		// The form always describes at least one booking; the last date
 		// is removed by changing it, not by deleting it.
@@ -962,6 +1005,7 @@
 		els.summaryTotal.textContent = grandTotal() + config.pricing.currency;
 
 		updateAddDateButton();
+		updateBranchNote();
 		updateSummaryMedia();
 	}
 

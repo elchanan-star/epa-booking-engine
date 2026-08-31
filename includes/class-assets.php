@@ -142,7 +142,8 @@ class EPA_Booking_Engine_Assets {
 				'editDate'           => __( 'Edit', 'epa-booking-engine' ),
 				'removeDate'         => __( 'Remove', 'epa-booking-engine' ),
 				'maxDatesReached'    => __( 'You can book up to 4 dates in one order. For more, please contact the restaurant.', 'epa-booking-engine' ),
-				'dateAlreadyChosen'  => __( 'That date is already in your booking. Please pick a different one.', 'epa-booking-engine' ),
+				'dateAlreadyChosen'  => __( 'Already in your booking', 'epa-booking-engine' ),
+				'branchShared'       => __( 'The branch applies to all the dates in this booking. Changing it here changes it for all of them.', 'epa-booking-engine' ),
 			) ),
 			'maxDates' => 4,
 		);

@@ -101,6 +101,8 @@ class EPA_Booking_Engine_Shortcodes {
 					</div>
 				<?php endforeach; ?>
 			</div>
+			<?php /* Shown by booking.js once the booking has more than one date: the branch is shared by all of them. */ ?>
+			<p class="epa-be-step-hint" id="epa-be-branch-note" hidden></p>
 			<p class="epa-be-error" data-error-for="branch"></p>
 		</section>
 		<?php

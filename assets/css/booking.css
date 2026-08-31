@@ -668,3 +668,31 @@
 	border-style: solid;
 	color: var(--epa-gold, currentColor);
 }
+
+/* ---------- Multi-date refinements (1.6.2) ---------- */
+
+/* A date already in the booking. Left visible rather than hidden so the
+   guest can see it is theirs, not that it stopped being offered. */
+.epa-booking-engine .epa-be-shabbat-card.is-taken {
+	opacity: 0.45;
+	cursor: not-allowed;
+	pointer-events: none;
+}
+
+.epa-booking-engine .epa-be-shabbat-card-taken {
+	display: block;
+	margin-top: 4px;
+	font-size: 0.8em;
+	font-style: italic;
+}
+
+/* The meal line is one run of text, not a label/value pair, so it must
+   not be stretched across the row - that dropped "Children: 0" onto its
+   own line hard against the far edge. */
+.epa-booking-engine .epa-be-summary-meal-line {
+	justify-content: flex-start;
+}
+
+.epa-booking-engine .epa-be-summary-meal-line span {
+	text-align: start;
+}
