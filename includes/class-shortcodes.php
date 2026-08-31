@@ -206,8 +206,6 @@ class EPA_Booking_Engine_Shortcodes {
 				 */
 				?>
 				<div class="epa-be-summary-dates" id="epa-be-summary-dates"
-					data-label-date="<?php echo esc_attr( $texts['summary_shabbat_label'] ); ?>"
-					data-label-meals="<?php echo esc_attr( $texts['summary_meals_label'] ); ?>"
 					data-label-adult="<?php echo esc_attr( $texts['adult_label'] ); ?>"
 					data-label-child="<?php echo esc_attr( $texts['child_label'] ); ?>"></div>
 

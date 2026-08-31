@@ -204,20 +204,40 @@
 					Object.assign( combined.holidays, calendar.holidays );
 				} );
 
-				// A festival that falls on a Saturday is already in the
-				// Shabbat list, carrying its own name since 1.4.0. Adding
-				// it again would offer the same date twice.
-				var seen = {};
-				var pairs = [];
+				/*
+				 * A festival that falls on a Saturday appears twice: once
+				 * from getNextSaturdays(), once from holidayOptions().
+				 * Offering it twice would be wrong, so the duplicate is
+				 * dropped - but the festival flag has to survive.
+				 *
+				 * It did not. The Saturday copy is generated first and
+				 * carries no isHoliday, so the festival copy was thrown
+				 * away flag and all, and the form priced Rosh Hashana
+				 * 2026 - a Saturday - as an ordinary Shabbat. It LOOKED
+				 * right, because the card's name is read from Hebcal
+				 * separately and said "Rosh Hashana" either way.
+				 *
+				 * The server was never fooled: it re-derives the festival
+				 * from the date before charging. So the screen and the
+				 * charge disagreed, and only agreed by accident while the
+				 * festival prices were left empty and fell back to the
+				 * Shabbat ones. Filling those prices in would have turned
+				 * this into a customer being shown one number and charged
+				 * another.
+				 */
+				var byDate = {};
+				var pairs  = [];
 
 				saturdays.concat( holidayOptions( calendars ) ).forEach( function ( pair ) {
 					var iso = toISODate( pair.saturday );
 
-					if ( seen[ iso ] ) {
+					if ( byDate[ iso ] ) {
+						// Seen already: keep the entry, raise the flag.
+						byDate[ iso ].isHoliday = byDate[ iso ].isHoliday || !! pair.isHoliday;
 						return;
 					}
 
-					seen[ iso ] = true;
+					byDate[ iso ] = pair;
 					pairs.push( pair );
 				} );
 
@@ -967,8 +987,10 @@
 			var head = document.createElement( 'div' );
 			head.className = 'epa-be-summary-row epa-be-summary-date-head';
 
+			// No "Shabbat:" prefix. The label already names the date, and
+			// on a festival the fixed prefix read "Shabbat: Rosh Hashana".
 			var name = document.createElement( 'span' );
-			name.textContent = labels.labelDate + ': ' + ( entry.label || '—' );
+			name.textContent = entry.label || '—';
 			head.appendChild( name );
 
 			head.appendChild( buildDateActions( index ) );
