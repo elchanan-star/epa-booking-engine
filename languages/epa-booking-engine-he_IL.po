@@ -1,0 +1,515 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: EPA Booking Engine\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$d adults, %2$d children"
+msgstr "%1$d מבוגרים, %2$d ילדים"
+
+msgid "%1$s: %2$d adults, %3$d children"
+msgstr "%1$s: %2$d מבוגרים, %3$d ילדים"
+
+msgid "%s orders to"
+msgstr "הזמנות %s אל"
+
+msgid "A valid email address is required."
+msgstr "נדרשת כתובת אימייל תקינה."
+
+msgid "Add another date"
+msgstr "הוספת תאריך נוסף"
+
+msgid "Adult Label"
+msgstr "תווית מבוגר"
+
+msgid "Adult Price"
+msgstr "מחיר למבוגר"
+
+msgid "Adults"
+msgstr "מבוגרים"
+
+msgid "All Booking Statuses"
+msgstr "כל סטטוסי ההזמנה"
+
+msgid "All Payment Statuses"
+msgstr "כל סטטוסי התשלום"
+
+msgid "All Shabbatot"
+msgstr "כל השבתות"
+
+msgid "Already in your booking"
+msgstr "כבר בהזמנה שלכם"
+
+msgid "At least one diner is required for each selected meal."
+msgstr "צריך לפחות סועד אחד בכל סעודה שנבחרה."
+
+msgid "At least one meal must be selected."
+msgstr "צריך לבחור לפחות סעודה אחת."
+
+msgid "Back Button Text"
+msgstr "טקסט כפתור החזרה"
+
+msgid "Bookable Festivals"
+msgstr "חגים הניתנים להזמנה"
+
+msgid "Booking #"
+msgstr "הזמנה מס׳"
+
+msgid "Booking Created"
+msgstr "ההזמנה נוצרה"
+
+msgid "Booking Form Title"
+msgstr "כותרת טופס ההזמנה"
+
+msgid "Booking ID"
+msgstr "מזהה הזמנה"
+
+msgid "Booking Reference"
+msgstr "אסמכתת הזמנה"
+
+msgid "Booking Status"
+msgstr "סטטוס הזמנה"
+
+msgid "Booking Timeline"
+msgstr "ציר הזמן של ההזמנה"
+
+msgid "Booking for more than one date? Choose the first one now — you can add the rest at the end."
+msgstr "מזמינים ליותר מתאריך אחד? בחרו את הראשון עכשיו — את השאר אפשר להוסיף בסוף."
+
+msgid "Booking not found."
+msgstr "ההזמנה לא נמצאה."
+
+msgid "Booking status re-synced from WooCommerce."
+msgstr "סטטוס ההזמנה סונכרן מחדש מווקומרס."
+
+msgid "Bookings"
+msgstr "הזמנות"
+
+msgid "Branch"
+msgstr "סניף"
+
+msgid "Buttons"
+msgstr "כפתורים"
+
+msgid "Cancelled"
+msgstr "בוטלה"
+
+msgid "Changing this only updates EPA Booking Engine's own record. It does not change the WooCommerce order."
+msgstr "שינוי כאן מעדכן רק את הרשומה של התוסף. הוא לא משנה את הזמנת הווקומרס."
+
+msgid "Checkout Started"
+msgstr "התשלום התחיל"
+
+msgid "Child Label"
+msgstr "תווית ילד"
+
+msgid "Child Price"
+msgstr "מחיר לילד"
+
+msgid "Children"
+msgstr "ילדים"
+
+msgid "Choose image"
+msgstr "בחירת תמונה"
+
+msgid "Continue Button Text"
+msgstr "טקסט כפתור ההמשך"
+
+msgid "Copied!"
+msgstr "הועתק!"
+
+msgid "Copy Reference"
+msgstr "העתקת אסמכתא"
+
+msgid "Could not load Shabbat dates. Please refresh the page."
+msgstr "לא הצלחנו לטעון את תאריכי השבתות. רעננו את העמוד ונסו שוב."
+
+msgid "Could not save the booking. Please try again."
+msgstr "לא הצלחנו לשמור את ההזמנה. נסו שוב."
+
+msgid "Created"
+msgstr "נוצר"
+
+msgid "Creation Date"
+msgstr "תאריך יצירה"
+
+msgid "Currency"
+msgstr "מטבע"
+
+msgid "Currency Symbol"
+msgstr "סמל המטבע"
+
+msgid "Customer"
+msgstr "לקוח"
+
+msgid "Diaspora (Hebcal i=off)"
+msgstr "חו״ל (Hebcal i=off)"
+
+msgid "Diaspora / Israel Mode"
+msgstr "מצב חו״ל / ישראל"
+
+msgid "EPA Booking"
+msgstr "הזמנת EPA"
+
+msgid "Edit"
+msgstr "עריכה"
+
+msgid "Email"
+msgstr "אימייל"
+
+msgid "Email Field Label"
+msgstr "תווית שדה אימייל"
+
+msgid "Enabled"
+msgstr "פעיל"
+
+msgid "Error Message"
+msgstr "הודעת שגיאה"
+
+msgid "Festival Adult Price"
+msgstr "מחיר חג למבוגר"
+
+msgid "Festival Child Price"
+msgstr "מחיר חג לילד"
+
+msgid "Festival Title"
+msgstr "כותרת לחג"
+
+msgid "Festivals"
+msgstr "חגים"
+
+msgid "First Name"
+msgstr "שם פרטי"
+
+msgid "First Name Field Label"
+msgstr "תווית שדה שם פרטי"
+
+msgid "Friday Night Dinner"
+msgstr "סעודת ליל שבת"
+
+msgid "General Settings"
+msgstr "הגדרות כלליות"
+
+msgid "Guests"
+msgstr "סועדים"
+
+msgid "Guests per Meal"
+msgstr "סועדים לכל סעודה"
+
+msgid "Identification & Summary"
+msgstr "פרטים אישיים וסיכום"
+
+msgid "Israel (Hebcal i=on)"
+msgstr "ישראל (Hebcal i=on)"
+
+msgid "Labels"
+msgstr "תוויות"
+
+msgid "Last Name"
+msgstr "שם משפחה"
+
+msgid "Last Name Field Label"
+msgstr "תווית שדה שם משפחה"
+
+msgid "Last Update"
+msgstr "עדכון אחרון"
+
+msgid "Leave empty to charge the same as Shabbat."
+msgstr "השאירו ריק כדי לגבות את אותו מחיר כמו בשבת."
+
+msgid "Linked order not found"
+msgstr "ההזמנה המקושרת לא נמצאה"
+
+msgid "Loading available Shabbatot…"
+msgstr "טוען את השבתות הזמינות…"
+
+msgid "Meals"
+msgstr "סעודות"
+
+msgid "Meals & Pricing"
+msgstr "סעודות ומחירים"
+
+msgid "Missing required fields."
+msgstr "חסרים שדות חובה."
+
+msgid "No WooCommerce order yet — this booking has not been through checkout."
+msgstr "אין עדיין הזמנת ווקומרס — ההזמנה הזו לא עברה תשלום."
+
+msgid "Not checked out"
+msgstr "לא עבר לתשלום"
+
+msgid "Number of Future Shabbatot"
+msgstr "מספר השבתות הקרובות"
+
+msgid "Open Booking"
+msgstr "פתיחת ההזמנה"
+
+msgid "Open Checkout"
+msgstr "פתיחת התשלום"
+
+msgid "Open Order"
+msgstr "פתיחת ההזמנה"
+
+msgid "Open WooCommerce Order"
+msgstr "פתיחת הזמנת הווקומרס"
+
+msgid "Order"
+msgstr "הזמנת ווקומרס"
+
+msgid "Order Created"
+msgstr "הזמנת הווקומרס נוצרה"
+
+msgid "Order missing"
+msgstr "ההזמנה חסרה"
+
+msgid "Order notification per branch"
+msgstr "התראת הזמנה לכל סניף"
+
+msgid "Orphaned booking: a WooCommerce order was linked, but it no longer exists."
+msgstr "הזמנה יתומה: הייתה מקושרת להזמנת ווקומרס, והיא כבר לא קיימת."
+
+msgid "Parasha"
+msgstr "פרשה"
+
+msgid "Payment"
+msgstr "תשלום"
+
+msgid "Payment Completed"
+msgstr "התשלום הושלם"
+
+msgid "Payment Placeholder Text"
+msgstr "טקסט זמני לתשלום"
+
+msgid "Payment Status"
+msgstr "סטטוס תשלום"
+
+msgid "Pesach"
+msgstr "פסח"
+
+msgid "Phone"
+msgstr "טלפון"
+
+msgid "Phone Field Label"
+msgstr "תווית שדה טלפון"
+
+msgid "Please select a branch."
+msgstr "בחרו סניף."
+
+msgid "Re-reads the current WooCommerce order status and re-applies it to this booking, in case they ever drift out of sync."
+msgstr "קורא מחדש את סטטוס הזמנת הווקומרס ומחיל אותו על ההזמנה, למקרה שהשניים יצאו מסנכרון."
+
+msgid "Reconstructed from the current booking and order status — not a full historical audit log."
+msgstr "משוחזר מהסטטוס הנוכחי של ההזמנה ושל הזמנת הווקומרס — לא יומן היסטורי מלא."
+
+msgid "Reference"
+msgstr "אסמכתא"
+
+msgid "Refunded"
+msgstr "זוכתה"
+
+msgid "Remove"
+msgstr "הסרה"
+
+msgid "Reservation"
+msgstr "הזמנה"
+
+msgid "Rosh Hashana"
+msgstr "ראש השנה"
+
+msgid "Save Settings"
+msgstr "שמירת ההגדרות"
+
+msgid "Security check failed. Please refresh the page and try again."
+msgstr "בדיקת האבטחה נכשלה. רעננו את העמוד ונסו שוב."
+
+msgid "Select Label"
+msgstr "תווית ״בחירה״"
+
+msgid "Selected Label"
+msgstr "תווית ״נבחר״"
+
+msgid "Settings sections"
+msgstr "מקטעי ההגדרות"
+
+msgid "Shabbat"
+msgstr "שבת"
+
+msgid "Shabbat Lunch"
+msgstr "סעודת שבת"
+
+msgid "Shabbat Settings"
+msgstr "הגדרות שבת"
+
+msgid "Shabbat meals subtotal"
+msgstr "סכום ביניים - סעודות שבת"
+
+msgid "Shavuot"
+msgstr "שבועות"
+
+msgid "Shmini Atzeret"
+msgstr "שמיני עצרת"
+
+msgid "Show this meal on the front-end"
+msgstr "הצגת הסעודה הזו באתר"
+
+msgid "Shown beside the summary when a guest selects this meal. Optional."
+msgstr "מוצגת לצד הסיכום כשהלקוח בוחר את הסעודה. לא חובה."
+
+msgid "Shown instead of the title above when the booking is for a festival."
+msgstr "מוצג במקום הכותרת שלמעלה כשההזמנה היא לחג."
+
+msgid "Simchat Torah"
+msgstr "שמחת תורה"
+
+msgid "Step 1 Title (Shabbat)"
+msgstr "כותרת שלב 1 (שבת)"
+
+msgid "Step 2 Title (Branch)"
+msgstr "כותרת שלב 2 (סניף)"
+
+msgid "Step 3 Title (Meals)"
+msgstr "כותרת שלב 3 (סעודות)"
+
+msgid "Step 4 Title (Diners)"
+msgstr "כותרת שלב 4 (סועדים)"
+
+msgid "Step 5 Title (Identification)"
+msgstr "כותרת שלב 5 (פרטים אישיים)"
+
+msgid "Step 6 Title (Summary)"
+msgstr "כותרת שלב 6 (סיכום)"
+
+msgid "Step Titles"
+msgstr "כותרות השלבים"
+
+msgid "Submit Button Text"
+msgstr "טקסט כפתור השליחה"
+
+msgid "Success Message"
+msgstr "הודעת הצלחה"
+
+msgid "Sukkot"
+msgstr "סוכות"
+
+msgid "Summary Image"
+msgstr "תמונה לסיכום"
+
+msgid "Summary: Branch Row Label"
+msgstr "סיכום: תווית שורת הסניף"
+
+msgid "Summary: Meals Row Label"
+msgstr "סיכום: תווית שורת הסעודות"
+
+msgid "Summary: Shabbat Row Label"
+msgstr "סיכום: תווית שורת השבת"
+
+msgid "Sync Status"
+msgstr "סנכרון סטטוס"
+
+msgid "Takeaway subtotal"
+msgstr "סכום ביניים - טייקאווי"
+
+msgid "Texts / Labels"
+msgstr "טקסטים ותוויות"
+
+msgid "The branch applies to all the dates in this booking. Changing it here changes it for all of them."
+msgstr "הסניף חל על כל התאריכים בהזמנה. שינוי כאן ישנה אותו לכולם."
+
+msgid "This booking could not be added to your cart. Please try booking again."
+msgstr "לא הצלחנו להוסיף את ההזמנה לעגלה. נסו להזמין שוב."
+
+msgid "This booking is orphaned: it references a WooCommerce order that no longer exists."
+msgstr "ההזמנה הזו יתומה: היא מפנה להזמנת ווקומרס שכבר לא קיימת."
+
+msgid "This booking link is invalid or has expired. Please start your booking again."
+msgstr "הקישור להזמנה אינו תקין או שפג תוקפו. התחילו הזמנה חדשה."
+
+msgid "Ticked festivals are offered alongside the upcoming Shabbatot, including those that do not fall on a Saturday. Festival days only - the eves and intermediate days are not offered."
+msgstr "חגים מסומנים מוצעים לצד השבתות הקרובות, כולל כאלה שאינם נופלים בשבת. ימי החג בלבד - ערבי החג וחול המועד לא מוצעים."
+
+msgid "Title"
+msgstr "כותרת"
+
+msgid "Total"
+msgstr "סה״כ"
+
+msgid "Total Guests"
+msgstr "סה״כ סועדים"
+
+msgid "Total Label"
+msgstr "תווית סה״כ"
+
+msgid "Total Price"
+msgstr "מחיר כולל"
+
+msgid "Validation Messages"
+msgstr "הודעות ולידציה"
+
+msgid "Validation: Invalid Email"
+msgstr "ולידציה: אימייל לא תקין"
+
+msgid "Validation: Invalid Phone"
+msgstr "ולידציה: טלפון לא תקין"
+
+msgid "Validation: Missing Branch"
+msgstr "ולידציה: לא נבחר סניף"
+
+msgid "Validation: Missing First Name"
+msgstr "ולידציה: חסר שם פרטי"
+
+msgid "Validation: Missing Guests"
+msgstr "ולידציה: לא הוזנו סועדים"
+
+msgid "Validation: Missing Last Name"
+msgstr "ולידציה: חסר שם משפחה"
+
+msgid "Validation: Missing Meal"
+msgstr "ולידציה: לא נבחרה סעודה"
+
+msgid "Validation: Missing Phone"
+msgstr "ולידציה: חסר טלפון"
+
+msgid "Validation: Missing Shabbat"
+msgstr "ולידציה: לא נבחרה שבת"
+
+msgid "Where the New Order notification goes for each branch. Leave a branch empty to keep sending it to the default WooCommerce recipient (WooCommerce > Settings > Emails > New order). Only booking orders carry a branch; takeaway-only orders always use the WooCommerce recipient."
+msgstr "לאן נשלחת התראת ההזמנה החדשה בכל סניף. השאירו סניף ריק כדי להמשיך לשלוח לנמען ברירת המחדל של ווקומרס (ווקומרס > הגדרות > אימיילים > הזמנה חדשה). רק הזמנות שולחן נושאות סניף; הזמנות טייקאווי בלבד נשלחות תמיד לנמען של ווקומרס."
+
+msgid "WooCommerce"
+msgstr "ווקומרס"
+
+msgid "WooCommerce Order"
+msgstr "הזמנת ווקומרס"
+
+msgid "WooCommerce Product ID"
+msgstr "מזהה מוצר בווקומרס"
+
+msgid "WooCommerce is active, but this product ID does not resolve to a real product. Bookings will still be saved, but checkout will not be offered until this is fixed."
+msgstr "ווקומרס פעיל, אבל מזהה המוצר הזה לא מוביל למוצר אמיתי. ההזמנות יישמרו, אבל שלב התשלום לא יוצע עד שזה יתוקן."
+
+msgid "WooCommerce is active. Bookings will be added to cart against: %1$s (ID %2$d)."
+msgstr "ווקומרס פעיל. ההזמנות יתווספו לעגלה מול: %1$s (מזהה %2$d)."
+
+msgid "WooCommerce is not active."
+msgstr "ווקומרס אינו פעיל."
+
+msgid "WooCommerce is not active. Bookings will be saved by EPA Booking Engine only, with no checkout step, until WooCommerce is installed and activated."
+msgstr "ווקומרס אינו פעיל. ההזמנות יישמרו בתוסף בלבד, בלי שלב תשלום, עד שווקומרס יותקן ויופעל."
+
+msgid "WooCommerce is not active. This booking cannot be checked out until it is."
+msgstr "ווקומרס אינו פעיל. אי אפשר להעביר את ההזמנה לתשלום עד שיופעל."
+
+msgid "Yom Kippur is not listed: its meals fall before and after the fast, which the evening/day pair booked here does not describe."
+msgstr "יום כיפור אינו ברשימה: הסעודות שלו הן לפני הצום ואחריו, וזה לא מה שזוג הסעודות ערב/יום שמוזמן כאן מתאר."
+
+msgid "You are not allowed to do that."
+msgstr "אין לכם הרשאה לפעולה הזו."
+
+msgid "You can book up to 4 dates in one order. For more, please contact the restaurant."
+msgstr "אפשר להזמין עד 4 תאריכים בהזמנה אחת. ליותר מזה, צרו קשר עם המסעדה."
+
+msgid "— Not checked out yet"
+msgstr "— עוד לא עבר לתשלום"

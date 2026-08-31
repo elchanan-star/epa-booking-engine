@@ -3,9 +3,10 @@
  * Plugin Name: EPA Booking Engine
  * Plugin URI: https://epa-productions.com
  * Description: Generic booking engine for Shabbat meals, workshops, hotels, events and more. First implementation: Shabbat meal reservations for a Tbilisi restaurant.
- * Version: 1.6.3
+ * Version: 1.7.0
  * Author: EPA Productions
  * Text Domain: epa-booking-engine
+ * Domain Path: /languages
  * Requires at least: 5.8
  * Requires PHP: 7.4
  */
@@ -14,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // No direct access.
 }
 
-define( 'EPA_BOOKING_ENGINE_VERSION', '1.6.3' );
+define( 'EPA_BOOKING_ENGINE_VERSION', '1.7.0' );
 define( 'EPA_BOOKING_ENGINE_FILE', __FILE__ );
 define( 'EPA_BOOKING_ENGINE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'EPA_BOOKING_ENGINE_URL', plugin_dir_url( __FILE__ ) );
@@ -54,6 +55,30 @@ require_once EPA_BOOKING_ENGINE_PATH . 'includes/admin/class-booking-filters.php
  * token living on every client site, and a client site is exactly the
  * place a token cannot be protected.
  */
+/**
+ * Loads the Hebrew translation.
+ *
+ * The site this was built for runs in en_US with TranslatePress adding
+ * Hebrew, and TranslatePress switches WordPress's own locale to he_IL
+ * on a Hebrew page - so __() resolves through this catalogue with no
+ * further wiring.
+ *
+ * It is a real translation file rather than more rows in the
+ * TranslatePress dictionary because TranslatePress only ever sees
+ * rendered HTML. A REST error returned as JSON, a wp_die() page and
+ * the body of an order email are none of those, and they are exactly
+ * where a booking that went wrong has to explain itself. A catalogue
+ * also travels with the plugin instead of living in one site's tables.
+ */
+function epa_booking_engine_load_textdomain() {
+	load_plugin_textdomain(
+		'epa-booking-engine',
+		false,
+		dirname( plugin_basename( EPA_BOOKING_ENGINE_FILE ) ) . '/languages'
+	);
+}
+add_action( 'init', 'epa_booking_engine_load_textdomain' );
+
 function epa_booking_engine_updates() {
 	$loader = EPA_BOOKING_ENGINE_PATH . 'vendor/plugin-update-checker/plugin-update-checker.php';
 
