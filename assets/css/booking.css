@@ -686,13 +686,23 @@
 	font-style: italic;
 }
 
-/* The meal line is one run of text, not a label/value pair, so it must
-   not be stretched across the row - that dropped "Children: 0" onto its
-   own line hard against the far edge. */
+/* Name on one line, counts on the next. Where the break falls is a
+   decision here, not a consequence of the column width. */
 .epa-booking-engine .epa-be-summary-meal-line {
-	justify-content: flex-start;
+	display: block;
+	padding-inline-start: 14px;
+	margin: 6px 0;
 }
 
-.epa-booking-engine .epa-be-summary-meal-line span {
+.epa-booking-engine .epa-be-summary-meal-name {
+	display: block;
+	font-weight: 600;
 	text-align: start;
+}
+
+.epa-booking-engine .epa-be-summary-meal-guests {
+	display: block;
+	text-align: start;
+	font-size: 0.92em;
+	opacity: 0.85;
 }

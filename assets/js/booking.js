@@ -1044,15 +1044,28 @@
 				var meal   = mealFor( key, entry.isHoliday );
 				var guests = entry.guests[ key ] || { adults: 0, children: 0 };
 
+				/*
+				 * The meal name gets its own line and the counts sit
+				 * under it. On one line separated by a dot, the text
+				 * broke wherever it happened to run out of room - most
+				 * often leaving "Children: 0" stranded on a line of its
+				 * own. Deciding where it breaks beats letting the width
+				 * decide.
+				 */
 				var line = document.createElement( 'div' );
-				line.className = 'epa-be-summary-row epa-be-summary-meal-line';
+				line.className = 'epa-be-summary-meal-line';
 
-				var text = document.createElement( 'span' );
-				text.textContent = ( meal ? meal.label : key )
-					+ ' · ' + labels.labelAdult + ': ' + guests.adults
+				var name = document.createElement( 'span' );
+				name.className = 'epa-be-summary-meal-name';
+				name.textContent = meal ? meal.label : key;
+
+				var counts = document.createElement( 'span' );
+				counts.className = 'epa-be-summary-meal-guests';
+				counts.textContent = labels.labelAdult + ': ' + guests.adults
 					+ ', ' + labels.labelChild + ': ' + guests.children;
 
-				line.appendChild( text );
+				line.appendChild( name );
+				line.appendChild( counts );
 				block.appendChild( line );
 			} );
 
