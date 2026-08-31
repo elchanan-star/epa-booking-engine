@@ -3,7 +3,7 @@
  * Plugin Name: EPA Booking Engine
  * Plugin URI: https://epa-productions.com
  * Description: Generic booking engine for Shabbat meals, workshops, hotels, events and more. First implementation: Shabbat meal reservations for a Tbilisi restaurant.
- * Version: 1.7.0
+ * Version: 1.7.1
  * Author: EPA Productions
  * Text Domain: epa-booking-engine
  * Domain Path: /languages
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // No direct access.
 }
 
-define( 'EPA_BOOKING_ENGINE_VERSION', '1.7.0' );
+define( 'EPA_BOOKING_ENGINE_VERSION', '1.7.1' );
 define( 'EPA_BOOKING_ENGINE_FILE', __FILE__ );
 define( 'EPA_BOOKING_ENGINE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'EPA_BOOKING_ENGINE_URL', plugin_dir_url( __FILE__ ) );

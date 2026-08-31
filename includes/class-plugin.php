@@ -212,6 +212,48 @@ class EPA_Booking_Engine_Plugin {
 	 *
 	 * @return array
 	 */
+	/**
+	 * Translates a value that came out of the settings.
+	 *
+	 * Settings are database values, so gettext's extractor never sees
+	 * them and no .pot ever lists them. The shipped defaults are
+	 * nevertheless in the catalogue, put there deliberately, so a site
+	 * running them unchanged shows Hebrew.
+	 *
+	 * translate() rather than __() because the argument is a variable:
+	 * __() with a variable is the thing linters warn about, and this is
+	 * the function the warning points you to.
+	 *
+	 * A site whose admin has rewritten the text has no catalogue entry
+	 * for it, so it comes back untouched - which is what they asked for
+	 * by writing it.
+	 */
+	public static function translate_setting( $value ) {
+		if ( ! is_string( $value ) || '' === $value ) {
+			return $value;
+		}
+
+		return translate( $value, 'epa-booking-engine' );
+	}
+
+	/**
+	 * The front-end copy, translated.
+	 *
+	 * get_settings() deliberately keeps returning the raw stored values:
+	 * the settings screen has to show what is actually saved, or editing
+	 * a field would mean overwriting Hebrew with Hebrew and losing the
+	 * English original the catalogue is keyed on.
+	 */
+	public static function get_texts() {
+		$texts = self::get_settings()['texts'];
+
+		foreach ( $texts as $key => $value ) {
+			$texts[ $key ] = self::translate_setting( $value );
+		}
+
+		return $texts;
+	}
+
 	public static function get_pricing( $iso_date = '' ) {
 		$settings = self::get_settings();
 		$meals    = array();
@@ -233,7 +275,7 @@ class EPA_Booking_Engine_Plugin {
 			$holiday = self::holiday_prices( $meal );
 
 			$meals[ $meal_key ] = array(
-				'label'   => $is_holiday ? $holiday['label'] : $meal['title'],
+				'label'   => self::translate_setting( $is_holiday ? $holiday['label'] : $meal['title'] ),
 				'adult'   => $is_holiday ? $holiday['adult'] : (float) $meal['adult_price'],
 				'child'   => $is_holiday ? $holiday['child'] : (float) $meal['child_price'],
 				'image'   => self::get_meal_image( $meal ),
@@ -286,7 +328,7 @@ class EPA_Booking_Engine_Plugin {
 		$label = isset( $meal['holiday_title'] ) ? trim( (string) $meal['holiday_title'] ) : '';
 
 		return array(
-			'label' => '' !== $label ? $label : $meal['title'],
+			'label' => self::translate_setting( '' !== $label ? $label : $meal['title'] ),
 			'adult' => '' === $adult ? (float) $meal['adult_price'] : (float) $adult,
 			'child' => '' === $child ? (float) $meal['child_price'] : (float) $child,
 		);

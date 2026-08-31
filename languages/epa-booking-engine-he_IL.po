@@ -49,6 +49,9 @@ msgstr "צריך לפחות סועד אחד בכל סעודה שנבחרה."
 msgid "At least one meal must be selected."
 msgstr "צריך לבחור לפחות סעודה אחת."
 
+msgid "Back"
+msgstr "חזרה"
+
 msgid "Back Button Text"
 msgstr "טקסט כפתור החזרה"
 
@@ -112,8 +115,17 @@ msgstr "מחיר לילד"
 msgid "Children"
 msgstr "ילדים"
 
+msgid "Choose a Branch"
+msgstr "בחירת סניף"
+
+msgid "Choose a Shabbat"
+msgstr "בחירת שבת"
+
 msgid "Choose image"
 msgstr "בחירת תמונה"
+
+msgid "Confirm Booking"
+msgstr "אישור ההזמנה"
 
 msgid "Continue Button Text"
 msgstr "טקסט כפתור ההמשך"
@@ -151,6 +163,9 @@ msgstr "חו״ל (Hebcal i=off)"
 msgid "Diaspora / Israel Mode"
 msgstr "מצב חו״ל / ישראל"
 
+msgid "Diners"
+msgstr "סועדים"
+
 msgid "EPA Booking"
 msgstr "הזמנת EPA"
 
@@ -175,6 +190,12 @@ msgstr "מחיר חג למבוגר"
 msgid "Festival Child Price"
 msgstr "מחיר חג לילד"
 
+msgid "Festival Day Meal"
+msgstr "סעודת יום החג"
+
+msgid "Festival Evening Meal"
+msgstr "סעודת ליל החג"
+
 msgid "Festival Title"
 msgstr "כותרת לחג"
 
@@ -186,6 +207,9 @@ msgstr "שם פרטי"
 
 msgid "First Name Field Label"
 msgstr "תווית שדה שם פרטי"
+
+msgid "First name is required."
+msgstr "שם פרטי הוא שדה חובה."
 
 msgid "Friday Night Dinner"
 msgstr "סעודת ליל שבת"
@@ -202,6 +226,9 @@ msgstr "סועדים לכל סעודה"
 msgid "Identification & Summary"
 msgstr "פרטים אישיים וסיכום"
 
+msgid "Identification Details"
+msgstr "פרטים אישיים"
+
 msgid "Israel (Hebcal i=on)"
 msgstr "ישראל (Hebcal i=on)"
 
@@ -217,6 +244,9 @@ msgstr "תווית שדה שם משפחה"
 msgid "Last Update"
 msgstr "עדכון אחרון"
 
+msgid "Last name is required."
+msgstr "שם משפחה הוא שדה חובה."
+
 msgid "Leave empty to charge the same as Shabbat."
 msgstr "השאירו ריק כדי לגבות את אותו מחיר כמו בשבת."
 
@@ -226,6 +256,9 @@ msgstr "ההזמנה המקושרת לא נמצאה"
 msgid "Loading available Shabbatot…"
 msgstr "טוען את השבתות הזמינות…"
 
+msgid "Meal Selection"
+msgstr "בחירת סעודות"
+
 msgid "Meals"
 msgstr "סעודות"
 
@@ -234,6 +267,9 @@ msgstr "סעודות ומחירים"
 
 msgid "Missing required fields."
 msgstr "חסרים שדות חובה."
+
+msgid "Next"
+msgstr "המשך"
 
 msgid "No WooCommerce order yet — this booking has not been through checkout."
 msgstr "אין עדיין הזמנת ווקומרס — ההזמנה הזו לא עברה תשלום."
@@ -286,6 +322,9 @@ msgstr "טקסט זמני לתשלום"
 msgid "Payment Status"
 msgstr "סטטוס תשלום"
 
+msgid "Payment integration is coming soon. Submit your details and our team will confirm payment with you directly."
+msgstr "התשלום המקוון בדרך. שלחו את הפרטים ואנחנו נסגור אתכם את התשלום ישירות."
+
 msgid "Pesach"
 msgstr "פסח"
 
@@ -295,8 +334,26 @@ msgstr "טלפון"
 msgid "Phone Field Label"
 msgstr "תווית שדה טלפון"
 
+msgid "Phone number is required."
+msgstr "טלפון הוא שדה חובה."
+
+msgid "Please add at least one diner for each selected meal."
+msgstr "הוסיפו לפחות סועד אחד לכל סעודה שנבחרה."
+
+msgid "Please enter a valid email address."
+msgstr "הזינו כתובת אימייל תקינה."
+
+msgid "Please enter a valid phone number."
+msgstr "הזינו מספר טלפון תקין."
+
+msgid "Please select a Shabbat."
+msgstr "בחרו שבת."
+
 msgid "Please select a branch."
 msgstr "בחרו סניף."
+
+msgid "Please select at least one meal."
+msgstr "בחרו לפחות סעודה אחת."
 
 msgid "Re-reads the current WooCommerce order status and re-applies it to this booking, in case they ever drift out of sync."
 msgstr "קורא מחדש את סטטוס הזמנת הווקומרס ומחיל אותו על ההזמנה, למקרה שהשניים יצאו מסנכרון."
@@ -324,6 +381,9 @@ msgstr "שמירת ההגדרות"
 
 msgid "Security check failed. Please refresh the page and try again."
 msgstr "בדיקת האבטחה נכשלה. רעננו את העמוד ונסו שוב."
+
+msgid "Select"
+msgstr "בחירה"
 
 msgid "Select Label"
 msgstr "תווית ״בחירה״"
@@ -393,6 +453,9 @@ msgstr "הודעת הצלחה"
 
 msgid "Sukkot"
 msgstr "סוכות"
+
+msgid "Summary"
+msgstr "סיכום"
 
 msgid "Summary Image"
 msgstr "תמונה לסיכום"
@@ -513,3 +576,6 @@ msgstr "אפשר להזמין עד 4 תאריכים בהזמנה אחת. ליו�
 
 msgid "— Not checked out yet"
 msgstr "— עוד לא עבר לתשלום"
+
+msgid "✓ Selected"
+msgstr "✓ נבחר"

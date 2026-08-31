@@ -95,7 +95,7 @@ class EPA_Booking_Engine_Assets {
 		return array(
 			'settings' => array(
 				'currency'              => $settings['general']['currency'],
-				'formTitle'             => $settings['general']['form_title'],
+				'formTitle'             => EPA_Booking_Engine_Plugin::translate_setting( $settings['general']['form_title'] ),
 				'shabbatMode'           => EPA_Booking_Engine_Plugin::get_shabbat_mode(),
 				'upcomingCount'         => EPA_Booking_Engine_Plugin::get_upcoming_shabbatot_count(),
 				'hebcalEndpoint'        => 'https://www.hebcal.com/hebcal',
@@ -134,8 +134,8 @@ class EPA_Booking_Engine_Assets {
 				'phoneInvalid'      => $texts['validation_invalid_phone'],
 				'loadingShabbatot'   => __( 'Loading available Shabbatot…', 'epa-booking-engine' ),
 				'loadShabbatotError' => __( 'Could not load Shabbat dates. Please refresh the page.', 'epa-booking-engine' ),
-				'submitSuccess'      => $settings['general']['success_message'],
-				'submitError'        => $settings['general']['error_message'],
+				'submitSuccess'      => EPA_Booking_Engine_Plugin::translate_setting( $settings['general']['success_message'] ),
+				'submitError'        => EPA_Booking_Engine_Plugin::translate_setting( $settings['general']['error_message'] ),
 				/* Multi-date booking (1.6.0). */
 				'addDate'            => __( 'Add another date', 'epa-booking-engine' ),
 				'addDateHint'        => __( 'Booking for more than one date? Choose the first one now — you can add the rest at the end.', 'epa-booking-engine' ),

@@ -60,7 +60,7 @@ class EPA_Booking_Engine_Shortcodes {
 			return;
 		}
 		?>
-		<h2 class="epa-be-form-title"><?php echo esc_html( $settings['general']['form_title'] ); ?></h2>
+		<h2 class="epa-be-form-title"><?php echo esc_html( EPA_Booking_Engine_Plugin::translate_setting( $settings['general']['form_title'] ) ); ?></h2>
 		<?php
 	}
 

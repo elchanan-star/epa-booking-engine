@@ -251,9 +251,47 @@ ADMIN = {
     "Shabbat Lunch": "סעודת שבת",
 }
 
+# ---------------------------------------------------------------------
+# The defaults stored in the settings.
+#
+# These are database values, not code, so no extractor would ever find
+# them - but the plugin passes them through translate() when it renders,
+# so a site still running the shipped defaults gets Hebrew. A site whose
+# admin has rewritten them gets their own text back untouched, which is
+# the right answer.
+# ---------------------------------------------------------------------
+SETTINGS_DEFAULTS = {
+    "Choose a Shabbat": "בחירת שבת",
+    "Choose a Branch": "בחירת סניף",
+    "Meal Selection": "בחירת סעודות",
+    "Diners": "סועדים",
+    "Identification Details": "פרטים אישיים",
+    "Summary": "סיכום",
+    "Next": "המשך",
+    "Back": "חזרה",
+    "Confirm Booking": "אישור ההזמנה",
+    "Select": "בחירה",
+    "✓ Selected": "✓ נבחר",
+    "Payment integration is coming soon. Submit your details and our team will confirm payment with you directly.":
+        "התשלום המקוון בדרך. שלחו את הפרטים ואנחנו נסגור אתכם את התשלום ישירות.",
+    "Please select a Shabbat.": "בחרו שבת.",
+    "Please select at least one meal.": "בחרו לפחות סעודה אחת.",
+    "Please add at least one diner for each selected meal.":
+        "הוסיפו לפחות סועד אחד לכל סעודה שנבחרה.",
+    "First name is required.": "שם פרטי הוא שדה חובה.",
+    "Last name is required.": "שם משפחה הוא שדה חובה.",
+    "Please enter a valid email address.": "הזינו כתובת אימייל תקינה.",
+    "Phone number is required.": "טלפון הוא שדה חובה.",
+    "Please enter a valid phone number.": "הזינו מספר טלפון תקין.",
+    # Meal titles, also settings values.
+    "Festival Evening Meal": "סעודת ליל החג",
+    "Festival Day Meal": "סעודת יום החג",
+}
+
 TRANSLATIONS = {}
 TRANSLATIONS.update(GUEST)
 TRANSLATIONS.update(ADMIN)
+TRANSLATIONS.update(SETTINGS_DEFAULTS)
 
 
 def write_mo(path, entries, header):
