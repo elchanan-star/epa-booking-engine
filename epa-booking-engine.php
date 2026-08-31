@@ -37,6 +37,53 @@ require_once EPA_BOOKING_ENGINE_PATH . 'includes/admin/class-booking-search.php'
 require_once EPA_BOOKING_ENGINE_PATH . 'includes/admin/class-booking-filters.php';
 
 /**
+ * Updates straight from the public GitHub repository.
+ *
+ * The site checks the repo's latest release and offers the update on
+ * the Plugins screen like any other. That replaces uploading a ZIP by
+ * hand to every site running this plugin - the step that, being
+ * manual, was the one most likely not to happen.
+ *
+ * enableReleaseAssets() is not optional. Without it the checker
+ * downloads GitHub's generated source archive, whose top folder is
+ * named after the tag - installing that renames the plugin directory
+ * and WordPress loses track of the plugin. With it, the ZIP attached
+ * to the release is used, and that one has the right folder name.
+ *
+ * The repo is public on purpose: a private one would mean an access
+ * token living on every client site, and a client site is exactly the
+ * place a token cannot be protected.
+ */
+function epa_booking_engine_updates() {
+	$loader = EPA_BOOKING_ENGINE_PATH . 'vendor/plugin-update-checker/plugin-update-checker.php';
+
+	if ( ! file_exists( $loader ) ) {
+		return; // Running from a checkout without the library — updates simply stay manual.
+	}
+
+	require_once $loader;
+
+	$factory = 'YahnisElsts\PluginUpdateChecker\v5\PucFactory';
+
+	if ( ! class_exists( $factory ) ) {
+		return;
+	}
+
+	$checker = $factory::buildUpdateChecker(
+		'https://github.com/elchanan-star/epa-booking-engine/',
+		EPA_BOOKING_ENGINE_FILE,
+		'epa-booking-engine'
+	);
+
+	$api = $checker->getVcsApi();
+
+	if ( $api ) {
+		$api->enableReleaseAssets();
+	}
+}
+add_action( 'init', 'epa_booking_engine_updates' );
+
+/**
  * Boots the plugin. Kept outside the class so activation/deactivation
  * hooks below can reference the same singleton without side effects.
  */
