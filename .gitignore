@@ -1,0 +1,15 @@
+# Build output — the release ZIP is attached to a GitHub release, not committed.
+*.zip
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencies, if any are ever added
+node_modules/
+vendor/composer/
+
+# Local logs
+*.log
